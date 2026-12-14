@@ -1,0 +1,25 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "com.usetraced/traced",
+  "title": "Traced",
+  "description": "Read competitor website changes tracked by Traced: exact before/after page text and AI summaries.",
+  "websiteUrl": "https://usetraced.com/integrate",
+  "repository": {
+    "url": "https://github.com/practicalseo/traced-mcp",
+    "source": "github"
+  },
+  "icons": [
+    {
+      "src": "https://usetraced.com/traced-logo-512.png",
+      "mimeType": "image/png",
+      "sizes": ["512x512"]
+    }
+  ],
+  "version": "1.0.0",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://usetraced.com/api/mcp"
+    }
+  ]
+}
